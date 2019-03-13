@@ -1,7 +1,7 @@
 1. Copy the plugin file `templates/cart-table.php` to your child theme folder `woocommerce/wc-cart-pdf/cart-table.php`
-2. Replace the lines with the following and save: https://github.com/dkjensen/wc-cart-pdf/blob/e5f6b8ae2cd5acfb7bbc780670412623b8567085/templates/cart-table.php#L104-L107
+2. Replace [these lines](https://github.com/dkjensen/wc-cart-pdf/blob/e5f6b8ae2cd5acfb7bbc780670412623b8567085/templates/cart-table.php#L104-L107) with the following and save
 
-<?php
+        <?php
         /**
          * Show discounted subtotal from pricing deals plugin
          */
@@ -28,3 +28,7 @@
         </tr>
 
         <?php endif; ?>
+
+This will produce the cart PDF subtotals box to display like the following
+
+![](https://seattlewebco.com/wp-content/uploads/2019/03/screenshot-3.png)
