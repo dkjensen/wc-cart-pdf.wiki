@@ -7,7 +7,7 @@
          */
         global $vtprd_cart;
 
-        if( is_object( $vtprd_cart ) ) :
+        if( is_object( $vtprd_cart ) && $vtprd_cart->yousave_cart_total_amt > 0 ) :
         ?>
 
         <tr class="cart-subtotal">
